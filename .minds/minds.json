@@ -1,0 +1,12 @@
+[
+  {
+    "name": "@api-server",
+    "domain": "HTTP API server, routes, request handling",
+    "owns": ["src/server.ts"]
+  },
+  {
+    "name": "@api-store",
+    "domain": "Data store, types, business logic",
+    "owns": ["src/store.ts", "src/types.ts", "src/index.ts"]
+  }
+]
