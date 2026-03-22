@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "orchestratorRepo": "api",
+  "repos": [
+    {
+      "alias": "api",
+      "path": ".",
+      "testCommand": "bun test"
+    },
+    {
+      "alias": "client",
+      "path": "../boltwork-test-client",
+      "testCommand": "bun test"
+    }
+  ]
+}
